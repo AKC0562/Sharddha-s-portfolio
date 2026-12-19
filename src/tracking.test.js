@@ -3,10 +3,10 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { angleToPoint, buildAngleLookup, createTracker, shortestAngle } from './tracking.js';
 
-const frames = Array.from({ length: 192 }, (_, sourceFrame) => ({
+const frames = Array.from({ length: 360 }, (_, sourceFrame) => ({
   sourceFrame,
   file: `frames/frame-${String(sourceFrame).padStart(3, '0')}.webp`,
-  angle: (sourceFrame * 360) / 192,
+  angle: sourceFrame,
 }));
 
 test('screen angle uses right, down, left, up convention', () => {
@@ -20,9 +20,9 @@ test('lookup table contains one nearest still for each half-degree', () => {
   const lookup = buildAngleLookup(frames);
   assert.equal(lookup.length, 720);
   assert.equal(lookup[0].sourceFrame, 0);
-  assert.equal(lookup[180].sourceFrame, 48);
-  assert.equal(lookup[360].sourceFrame, 96);
-  assert.equal(lookup[540].sourceFrame, 144);
+  assert.equal(lookup[180].sourceFrame, 90);
+  assert.equal(lookup[360].sourceFrame, 180);
+  assert.equal(lookup[540].sourceFrame, 270);
 });
 
 test('tracker takes the shortest route and limits movement on a 60 fps tick', () => {

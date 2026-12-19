@@ -14,26 +14,27 @@ REVIEW_DIR = os.path.join(ROOT, "frame-review")
 # These are observed gaze landmarks in the supplied clip, not invented head views.
 ANCHORS = [
     (0, 225),
-    (16, 270),
-    (48, 315),
-    (76, 360),
-    (100, 405),
-    (118, 450),
-    (142, 495),
-    (166, 540),
-    (191, 585),
+    (30, 270),
+    (58, 315),
+    (88, 360),
+    (116, 405),
+    (136, 450),
+    (164, 495),
+    (194, 540),
+    (240, 585),
 ]
 GAZE_ANCHORS = [
     {"frame": 0, "label": "looking at camera"},
-    {"frame": 16, "label": "up"},
-    {"frame": 48, "label": "up-right"},
-    {"frame": 76, "label": "right"},
-    {"frame": 100, "label": "down-right"},
-    {"frame": 118, "label": "down"},
-    {"frame": 142, "label": "down-left"},
-    {"frame": 166, "label": "left"},
-    {"frame": 191, "label": "returning to camera"},
+    {"frame": 30, "label": "up"},
+    {"frame": 58, "label": "up-right"},
+    {"frame": 88, "label": "right"},
+    {"frame": 116, "label": "down-right"},
+    {"frame": 136, "label": "down"},
+    {"frame": 164, "label": "down-left"},
+    {"frame": 194, "label": "left"},
+    {"frame": 240, "label": "returning to camera"},
 ]
+CENTER_FRAME = 236
 
 
 def interpolate_angle(frame_index):
@@ -46,6 +47,9 @@ def interpolate_angle(frame_index):
 
 def make_contact_sheets(frames):
     os.makedirs(REVIEW_DIR, exist_ok=True)
+    for filename in os.listdir(REVIEW_DIR):
+        if filename.startswith("contact-sheet-") and filename.endswith(".jpg"):
+            os.remove(os.path.join(REVIEW_DIR, filename))
     sample_frames = [(index, image) for index, image in enumerate(frames) if index % 2 == 0]
     columns, rows, cell_width, cell_height = 6, 4, 220, 196
     for page_index in range((len(sample_frames) + columns * rows - 1) // (columns * rows)):
@@ -98,25 +102,29 @@ def main():
             "angle": round(interpolate_angle(index), 3),
         })
 
-    # Frame 4 is open-eyed and nearly straight-on in the contact sheets.
+    # Frame 236 is open-eyed and looking directly at the camera.
     center_path = os.path.join(ROOT, "public", "center.webp")
-    cv2.imwrite(center_path, frames[4], [cv2.IMWRITE_WEBP_QUALITY, 94])
+    if not cv2.imwrite(center_path, frames[CENTER_FRAME], [cv2.IMWRITE_WEBP_QUALITY, 94]):
+        raise RuntimeError(f"Could not write {center_path}")
 
     # This pixel is sampled directly from the first source frame's upper-left.
     # RGB order is used by CSS and Canvas.
-    blue, green, red = [int(value) for value in frames[0][8, 8]]
-    background = f"#{red:02X}{green:02X}{blue:02X}"
+    background_pixels = np.concatenate([image[:100, :100].reshape(-1, 3) for image in frames])
+    background_blue, background_green, background_red = [
+        int(value) for value in np.median(background_pixels, axis=0)
+    ]
+    background = f"#{background_red:02X}{background_green:02X}{background_blue:02X}"
     metadata = {
         "width": width,
         "height": height,
         "fps": fps,
         "frameCount": len(frames),
         "background": background,
-        "centerFrame": 4,
+        "centerFrame": CENTER_FRAME,
         "sourceMotion": "Mostly frontal face with an eye-gaze loop; no full head rotation.",
         "gazeAnchors": GAZE_ANCHORS,
         "unavailableDirections": ["up-left"],
-        "blinks": [[8, 14], [188, 191]],
+        "blinks": [[10, 17], [220, 223]],
         "frames": manifest_frames,
     }
     with open(os.path.join(ROOT, "public", "frames.json"), "w", encoding="utf-8") as file:
