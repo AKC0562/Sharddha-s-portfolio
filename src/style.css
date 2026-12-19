@@ -71,7 +71,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .button-outline:hover { color: var(--cream); background: var(--ink); }
 .hero-scroll { position: absolute; z-index: 2; right: var(--gutter); bottom: 40px; display: flex; align-items: center; gap: 14px; font-size: 11px; letter-spacing: .05em; }
 .hero-scroll i { display: block; width: 45px; height: 1px; background: var(--ink); }
-.hero-dp { position: absolute; z-index: 3; right: -10px; bottom: clamp(88px, 10.5vh, 102px); width: clamp(68px, 6vw, 88px); aspect-ratio: 1; border: 2px solid #F6EEDF; border-radius: 50%; object-fit: cover; box-shadow: 0 3px 14px #2A1C1555; }
+.hero-dp { position: absolute; z-index: 3; right: clamp(8px, .6vw, 10px); bottom: clamp(88px, 10.5vh, 100px); width: clamp(68px, 7vw, 100px); aspect-ratio: 1; border: 2px solid #F6EEDF; border-radius: 50%; object-fit: cover; box-shadow: 0 3px 14px #2A1C1555; transition: right .25s ease, bottom .25s ease, width .25s ease; }
 .hero-index { position: absolute; z-index: 2; left: var(--gutter); bottom: 42px; font-size: 11px; }
 .hero-index span { padding: 0 5px; opacity: .5; }
 
@@ -196,6 +196,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 @media (max-width: 800px) {
   :root { --gutter: 24px; }
   .hero { min-height: 670px; }
+  .hero-dp { display: none; }
   .hero::after { background: linear-gradient(90deg, #f02904db 0%, #f0290480 51%, transparent 100%), linear-gradient(0deg, #b51e0b40, transparent 60%); }
   .hero-copy { bottom: 110px; max-width: calc(100% - 48px); }
   .hero-note { display: none; }
