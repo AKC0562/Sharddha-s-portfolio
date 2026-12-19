@@ -1,0 +1,1022 @@
+{
+  "width": 1280,
+  "height": 720,
+  "fps": 24.0,
+  "frameCount": 192,
+  "background": "#F02904",
+  "centerFrame": 4,
+  "sourceMotion": "Mostly frontal face with an eye-gaze loop; no full head rotation.",
+  "gazeAnchors": [
+    {
+      "frame": 0,
+      "label": "looking at camera"
+    },
+    {
+      "frame": 16,
+      "label": "up"
+    },
+    {
+      "frame": 48,
+      "label": "up-right"
+    },
+    {
+      "frame": 76,
+      "label": "right"
+    },
+    {
+      "frame": 100,
+      "label": "down-right"
+    },
+    {
+      "frame": 118,
+      "label": "down"
+    },
+    {
+      "frame": 142,
+      "label": "down-left"
+    },
+    {
+      "frame": 166,
+      "label": "left"
+    },
+    {
+      "frame": 191,
+      "label": "returning to camera"
+    }
+  ],
+  "unavailableDirections": [
+    "up-left"
+  ],
+  "blinks": [
+    [
+      8,
+      14
+    ],
+    [
+      188,
+      191
+    ]
+  ],
+  "frames": [
+    {
+      "file": "frames/frame-000.webp",
+      "sourceFrame": 0,
+      "angle": 225.0
+    },
+    {
+      "file": "frames/frame-001.webp",
+      "sourceFrame": 1,
+      "angle": 227.812
+    },
+    {
+      "file": "frames/frame-002.webp",
+      "sourceFrame": 2,
+      "angle": 230.625
+    },
+    {
+      "file": "frames/frame-003.webp",
+      "sourceFrame": 3,
+      "angle": 233.438
+    },
+    {
+      "file": "frames/frame-004.webp",
+      "sourceFrame": 4,
+      "angle": 236.25
+    },
+    {
+      "file": "frames/frame-005.webp",
+      "sourceFrame": 5,
+      "angle": 239.062
+    },
+    {
+      "file": "frames/frame-006.webp",
+      "sourceFrame": 6,
+      "angle": 241.875
+    },
+    {
+      "file": "frames/frame-007.webp",
+      "sourceFrame": 7,
+      "angle": 244.688
+    },
+    {
+      "file": "frames/frame-008.webp",
+      "sourceFrame": 8,
+      "angle": 247.5
+    },
+    {
+      "file": "frames/frame-009.webp",
+      "sourceFrame": 9,
+      "angle": 250.312
+    },
+    {
+      "file": "frames/frame-010.webp",
+      "sourceFrame": 10,
+      "angle": 253.125
+    },
+    {
+      "file": "frames/frame-011.webp",
+      "sourceFrame": 11,
+      "angle": 255.938
+    },
+    {
+      "file": "frames/frame-012.webp",
+      "sourceFrame": 12,
+      "angle": 258.75
+    },
+    {
+      "file": "frames/frame-013.webp",
+      "sourceFrame": 13,
+      "angle": 261.562
+    },
+    {
+      "file": "frames/frame-014.webp",
+      "sourceFrame": 14,
+      "angle": 264.375
+    },
+    {
+      "file": "frames/frame-015.webp",
+      "sourceFrame": 15,
+      "angle": 267.188
+    },
+    {
+      "file": "frames/frame-016.webp",
+      "sourceFrame": 16,
+      "angle": 270.0
+    },
+    {
+      "file": "frames/frame-017.webp",
+      "sourceFrame": 17,
+      "angle": 271.406
+    },
+    {
+      "file": "frames/frame-018.webp",
+      "sourceFrame": 18,
+      "angle": 272.812
+    },
+    {
+      "file": "frames/frame-019.webp",
+      "sourceFrame": 19,
+      "angle": 274.219
+    },
+    {
+      "file": "frames/frame-020.webp",
+      "sourceFrame": 20,
+      "angle": 275.625
+    },
+    {
+      "file": "frames/frame-021.webp",
+      "sourceFrame": 21,
+      "angle": 277.031
+    },
+    {
+      "file": "frames/frame-022.webp",
+      "sourceFrame": 22,
+      "angle": 278.438
+    },
+    {
+      "file": "frames/frame-023.webp",
+      "sourceFrame": 23,
+      "angle": 279.844
+    },
+    {
+      "file": "frames/frame-024.webp",
+      "sourceFrame": 24,
+      "angle": 281.25
+    },
+    {
+      "file": "frames/frame-025.webp",
+      "sourceFrame": 25,
+      "angle": 282.656
+    },
+    {
+      "file": "frames/frame-026.webp",
+      "sourceFrame": 26,
+      "angle": 284.062
+    },
+    {
+      "file": "frames/frame-027.webp",
+      "sourceFrame": 27,
+      "angle": 285.469
+    },
+    {
+      "file": "frames/frame-028.webp",
+      "sourceFrame": 28,
+      "angle": 286.875
+    },
+    {
+      "file": "frames/frame-029.webp",
+      "sourceFrame": 29,
+      "angle": 288.281
+    },
+    {
+      "file": "frames/frame-030.webp",
+      "sourceFrame": 30,
+      "angle": 289.688
+    },
+    {
+      "file": "frames/frame-031.webp",
+      "sourceFrame": 31,
+      "angle": 291.094
+    },
+    {
+      "file": "frames/frame-032.webp",
+      "sourceFrame": 32,
+      "angle": 292.5
+    },
+    {
+      "file": "frames/frame-033.webp",
+      "sourceFrame": 33,
+      "angle": 293.906
+    },
+    {
+      "file": "frames/frame-034.webp",
+      "sourceFrame": 34,
+      "angle": 295.312
+    },
+    {
+      "file": "frames/frame-035.webp",
+      "sourceFrame": 35,
+      "angle": 296.719
+    },
+    {
+      "file": "frames/frame-036.webp",
+      "sourceFrame": 36,
+      "angle": 298.125
+    },
+    {
+      "file": "frames/frame-037.webp",
+      "sourceFrame": 37,
+      "angle": 299.531
+    },
+    {
+      "file": "frames/frame-038.webp",
+      "sourceFrame": 38,
+      "angle": 300.938
+    },
+    {
+      "file": "frames/frame-039.webp",
+      "sourceFrame": 39,
+      "angle": 302.344
+    },
+    {
+      "file": "frames/frame-040.webp",
+      "sourceFrame": 40,
+      "angle": 303.75
+    },
+    {
+      "file": "frames/frame-041.webp",
+      "sourceFrame": 41,
+      "angle": 305.156
+    },
+    {
+      "file": "frames/frame-042.webp",
+      "sourceFrame": 42,
+      "angle": 306.562
+    },
+    {
+      "file": "frames/frame-043.webp",
+      "sourceFrame": 43,
+      "angle": 307.969
+    },
+    {
+      "file": "frames/frame-044.webp",
+      "sourceFrame": 44,
+      "angle": 309.375
+    },
+    {
+      "file": "frames/frame-045.webp",
+      "sourceFrame": 45,
+      "angle": 310.781
+    },
+    {
+      "file": "frames/frame-046.webp",
+      "sourceFrame": 46,
+      "angle": 312.188
+    },
+    {
+      "file": "frames/frame-047.webp",
+      "sourceFrame": 47,
+      "angle": 313.594
+    },
+    {
+      "file": "frames/frame-048.webp",
+      "sourceFrame": 48,
+      "angle": 315.0
+    },
+    {
+      "file": "frames/frame-049.webp",
+      "sourceFrame": 49,
+      "angle": 316.607
+    },
+    {
+      "file": "frames/frame-050.webp",
+      "sourceFrame": 50,
+      "angle": 318.214
+    },
+    {
+      "file": "frames/frame-051.webp",
+      "sourceFrame": 51,
+      "angle": 319.821
+    },
+    {
+      "file": "frames/frame-052.webp",
+      "sourceFrame": 52,
+      "angle": 321.429
+    },
+    {
+      "file": "frames/frame-053.webp",
+      "sourceFrame": 53,
+      "angle": 323.036
+    },
+    {
+      "file": "frames/frame-054.webp",
+      "sourceFrame": 54,
+      "angle": 324.643
+    },
+    {
+      "file": "frames/frame-055.webp",
+      "sourceFrame": 55,
+      "angle": 326.25
+    },
+    {
+      "file": "frames/frame-056.webp",
+      "sourceFrame": 56,
+      "angle": 327.857
+    },
+    {
+      "file": "frames/frame-057.webp",
+      "sourceFrame": 57,
+      "angle": 329.464
+    },
+    {
+      "file": "frames/frame-058.webp",
+      "sourceFrame": 58,
+      "angle": 331.071
+    },
+    {
+      "file": "frames/frame-059.webp",
+      "sourceFrame": 59,
+      "angle": 332.679
+    },
+    {
+      "file": "frames/frame-060.webp",
+      "sourceFrame": 60,
+      "angle": 334.286
+    },
+    {
+      "file": "frames/frame-061.webp",
+      "sourceFrame": 61,
+      "angle": 335.893
+    },
+    {
+      "file": "frames/frame-062.webp",
+      "sourceFrame": 62,
+      "angle": 337.5
+    },
+    {
+      "file": "frames/frame-063.webp",
+      "sourceFrame": 63,
+      "angle": 339.107
+    },
+    {
+      "file": "frames/frame-064.webp",
+      "sourceFrame": 64,
+      "angle": 340.714
+    },
+    {
+      "file": "frames/frame-065.webp",
+      "sourceFrame": 65,
+      "angle": 342.321
+    },
+    {
+      "file": "frames/frame-066.webp",
+      "sourceFrame": 66,
+      "angle": 343.929
+    },
+    {
+      "file": "frames/frame-067.webp",
+      "sourceFrame": 67,
+      "angle": 345.536
+    },
+    {
+      "file": "frames/frame-068.webp",
+      "sourceFrame": 68,
+      "angle": 347.143
+    },
+    {
+      "file": "frames/frame-069.webp",
+      "sourceFrame": 69,
+      "angle": 348.75
+    },
+    {
+      "file": "frames/frame-070.webp",
+      "sourceFrame": 70,
+      "angle": 350.357
+    },
+    {
+      "file": "frames/frame-071.webp",
+      "sourceFrame": 71,
+      "angle": 351.964
+    },
+    {
+      "file": "frames/frame-072.webp",
+      "sourceFrame": 72,
+      "angle": 353.571
+    },
+    {
+      "file": "frames/frame-073.webp",
+      "sourceFrame": 73,
+      "angle": 355.179
+    },
+    {
+      "file": "frames/frame-074.webp",
+      "sourceFrame": 74,
+      "angle": 356.786
+    },
+    {
+      "file": "frames/frame-075.webp",
+      "sourceFrame": 75,
+      "angle": 358.393
+    },
+    {
+      "file": "frames/frame-076.webp",
+      "sourceFrame": 76,
+      "angle": 0.0
+    },
+    {
+      "file": "frames/frame-077.webp",
+      "sourceFrame": 77,
+      "angle": 1.875
+    },
+    {
+      "file": "frames/frame-078.webp",
+      "sourceFrame": 78,
+      "angle": 3.75
+    },
+    {
+      "file": "frames/frame-079.webp",
+      "sourceFrame": 79,
+      "angle": 5.625
+    },
+    {
+      "file": "frames/frame-080.webp",
+      "sourceFrame": 80,
+      "angle": 7.5
+    },
+    {
+      "file": "frames/frame-081.webp",
+      "sourceFrame": 81,
+      "angle": 9.375
+    },
+    {
+      "file": "frames/frame-082.webp",
+      "sourceFrame": 82,
+      "angle": 11.25
+    },
+    {
+      "file": "frames/frame-083.webp",
+      "sourceFrame": 83,
+      "angle": 13.125
+    },
+    {
+      "file": "frames/frame-084.webp",
+      "sourceFrame": 84,
+      "angle": 15.0
+    },
+    {
+      "file": "frames/frame-085.webp",
+      "sourceFrame": 85,
+      "angle": 16.875
+    },
+    {
+      "file": "frames/frame-086.webp",
+      "sourceFrame": 86,
+      "angle": 18.75
+    },
+    {
+      "file": "frames/frame-087.webp",
+      "sourceFrame": 87,
+      "angle": 20.625
+    },
+    {
+      "file": "frames/frame-088.webp",
+      "sourceFrame": 88,
+      "angle": 22.5
+    },
+    {
+      "file": "frames/frame-089.webp",
+      "sourceFrame": 89,
+      "angle": 24.375
+    },
+    {
+      "file": "frames/frame-090.webp",
+      "sourceFrame": 90,
+      "angle": 26.25
+    },
+    {
+      "file": "frames/frame-091.webp",
+      "sourceFrame": 91,
+      "angle": 28.125
+    },
+    {
+      "file": "frames/frame-092.webp",
+      "sourceFrame": 92,
+      "angle": 30.0
+    },
+    {
+      "file": "frames/frame-093.webp",
+      "sourceFrame": 93,
+      "angle": 31.875
+    },
+    {
+      "file": "frames/frame-094.webp",
+      "sourceFrame": 94,
+      "angle": 33.75
+    },
+    {
+      "file": "frames/frame-095.webp",
+      "sourceFrame": 95,
+      "angle": 35.625
+    },
+    {
+      "file": "frames/frame-096.webp",
+      "sourceFrame": 96,
+      "angle": 37.5
+    },
+    {
+      "file": "frames/frame-097.webp",
+      "sourceFrame": 97,
+      "angle": 39.375
+    },
+    {
+      "file": "frames/frame-098.webp",
+      "sourceFrame": 98,
+      "angle": 41.25
+    },
+    {
+      "file": "frames/frame-099.webp",
+      "sourceFrame": 99,
+      "angle": 43.125
+    },
+    {
+      "file": "frames/frame-100.webp",
+      "sourceFrame": 100,
+      "angle": 45.0
+    },
+    {
+      "file": "frames/frame-101.webp",
+      "sourceFrame": 101,
+      "angle": 47.5
+    },
+    {
+      "file": "frames/frame-102.webp",
+      "sourceFrame": 102,
+      "angle": 50.0
+    },
+    {
+      "file": "frames/frame-103.webp",
+      "sourceFrame": 103,
+      "angle": 52.5
+    },
+    {
+      "file": "frames/frame-104.webp",
+      "sourceFrame": 104,
+      "angle": 55.0
+    },
+    {
+      "file": "frames/frame-105.webp",
+      "sourceFrame": 105,
+      "angle": 57.5
+    },
+    {
+      "file": "frames/frame-106.webp",
+      "sourceFrame": 106,
+      "angle": 60.0
+    },
+    {
+      "file": "frames/frame-107.webp",
+      "sourceFrame": 107,
+      "angle": 62.5
+    },
+    {
+      "file": "frames/frame-108.webp",
+      "sourceFrame": 108,
+      "angle": 65.0
+    },
+    {
+      "file": "frames/frame-109.webp",
+      "sourceFrame": 109,
+      "angle": 67.5
+    },
+    {
+      "file": "frames/frame-110.webp",
+      "sourceFrame": 110,
+      "angle": 70.0
+    },
+    {
+      "file": "frames/frame-111.webp",
+      "sourceFrame": 111,
+      "angle": 72.5
+    },
+    {
+      "file": "frames/frame-112.webp",
+      "sourceFrame": 112,
+      "angle": 75.0
+    },
+    {
+      "file": "frames/frame-113.webp",
+      "sourceFrame": 113,
+      "angle": 77.5
+    },
+    {
+      "file": "frames/frame-114.webp",
+      "sourceFrame": 114,
+      "angle": 80.0
+    },
+    {
+      "file": "frames/frame-115.webp",
+      "sourceFrame": 115,
+      "angle": 82.5
+    },
+    {
+      "file": "frames/frame-116.webp",
+      "sourceFrame": 116,
+      "angle": 85.0
+    },
+    {
+      "file": "frames/frame-117.webp",
+      "sourceFrame": 117,
+      "angle": 87.5
+    },
+    {
+      "file": "frames/frame-118.webp",
+      "sourceFrame": 118,
+      "angle": 90.0
+    },
+    {
+      "file": "frames/frame-119.webp",
+      "sourceFrame": 119,
+      "angle": 91.875
+    },
+    {
+      "file": "frames/frame-120.webp",
+      "sourceFrame": 120,
+      "angle": 93.75
+    },
+    {
+      "file": "frames/frame-121.webp",
+      "sourceFrame": 121,
+      "angle": 95.625
+    },
+    {
+      "file": "frames/frame-122.webp",
+      "sourceFrame": 122,
+      "angle": 97.5
+    },
+    {
+      "file": "frames/frame-123.webp",
+      "sourceFrame": 123,
+      "angle": 99.375
+    },
+    {
+      "file": "frames/frame-124.webp",
+      "sourceFrame": 124,
+      "angle": 101.25
+    },
+    {
+      "file": "frames/frame-125.webp",
+      "sourceFrame": 125,
+      "angle": 103.125
+    },
+    {
+      "file": "frames/frame-126.webp",
+      "sourceFrame": 126,
+      "angle": 105.0
+    },
+    {
+      "file": "frames/frame-127.webp",
+      "sourceFrame": 127,
+      "angle": 106.875
+    },
+    {
+      "file": "frames/frame-128.webp",
+      "sourceFrame": 128,
+      "angle": 108.75
+    },
+    {
+      "file": "frames/frame-129.webp",
+      "sourceFrame": 129,
+      "angle": 110.625
+    },
+    {
+      "file": "frames/frame-130.webp",
+      "sourceFrame": 130,
+      "angle": 112.5
+    },
+    {
+      "file": "frames/frame-131.webp",
+      "sourceFrame": 131,
+      "angle": 114.375
+    },
+    {
+      "file": "frames/frame-132.webp",
+      "sourceFrame": 132,
+      "angle": 116.25
+    },
+    {
+      "file": "frames/frame-133.webp",
+      "sourceFrame": 133,
+      "angle": 118.125
+    },
+    {
+      "file": "frames/frame-134.webp",
+      "sourceFrame": 134,
+      "angle": 120.0
+    },
+    {
+      "file": "frames/frame-135.webp",
+      "sourceFrame": 135,
+      "angle": 121.875
+    },
+    {
+      "file": "frames/frame-136.webp",
+      "sourceFrame": 136,
+      "angle": 123.75
+    },
+    {
+      "file": "frames/frame-137.webp",
+      "sourceFrame": 137,
+      "angle": 125.625
+    },
+    {
+      "file": "frames/frame-138.webp",
+      "sourceFrame": 138,
+      "angle": 127.5
+    },
+    {
+      "file": "frames/frame-139.webp",
+      "sourceFrame": 139,
+      "angle": 129.375
+    },
+    {
+      "file": "frames/frame-140.webp",
+      "sourceFrame": 140,
+      "angle": 131.25
+    },
+    {
+      "file": "frames/frame-141.webp",
+      "sourceFrame": 141,
+      "angle": 133.125
+    },
+    {
+      "file": "frames/frame-142.webp",
+      "sourceFrame": 142,
+      "angle": 135.0
+    },
+    {
+      "file": "frames/frame-143.webp",
+      "sourceFrame": 143,
+      "angle": 136.875
+    },
+    {
+      "file": "frames/frame-144.webp",
+      "sourceFrame": 144,
+      "angle": 138.75
+    },
+    {
+      "file": "frames/frame-145.webp",
+      "sourceFrame": 145,
+      "angle": 140.625
+    },
+    {
+      "file": "frames/frame-146.webp",
+      "sourceFrame": 146,
+      "angle": 142.5
+    },
+    {
+      "file": "frames/frame-147.webp",
+      "sourceFrame": 147,
+      "angle": 144.375
+    },
+    {
+      "file": "frames/frame-148.webp",
+      "sourceFrame": 148,
+      "angle": 146.25
+    },
+    {
+      "file": "frames/frame-149.webp",
+      "sourceFrame": 149,
+      "angle": 148.125
+    },
+    {
+      "file": "frames/frame-150.webp",
+      "sourceFrame": 150,
+      "angle": 150.0
+    },
+    {
+      "file": "frames/frame-151.webp",
+      "sourceFrame": 151,
+      "angle": 151.875
+    },
+    {
+      "file": "frames/frame-152.webp",
+      "sourceFrame": 152,
+      "angle": 153.75
+    },
+    {
+      "file": "frames/frame-153.webp",
+      "sourceFrame": 153,
+      "angle": 155.625
+    },
+    {
+      "file": "frames/frame-154.webp",
+      "sourceFrame": 154,
+      "angle": 157.5
+    },
+    {
+      "file": "frames/frame-155.webp",
+      "sourceFrame": 155,
+      "angle": 159.375
+    },
+    {
+      "file": "frames/frame-156.webp",
+      "sourceFrame": 156,
+      "angle": 161.25
+    },
+    {
+      "file": "frames/frame-157.webp",
+      "sourceFrame": 157,
+      "angle": 163.125
+    },
+    {
+      "file": "frames/frame-158.webp",
+      "sourceFrame": 158,
+      "angle": 165.0
+    },
+    {
+      "file": "frames/frame-159.webp",
+      "sourceFrame": 159,
+      "angle": 166.875
+    },
+    {
+      "file": "frames/frame-160.webp",
+      "sourceFrame": 160,
+      "angle": 168.75
+    },
+    {
+      "file": "frames/frame-161.webp",
+      "sourceFrame": 161,
+      "angle": 170.625
+    },
+    {
+      "file": "frames/frame-162.webp",
+      "sourceFrame": 162,
+      "angle": 172.5
+    },
+    {
+      "file": "frames/frame-163.webp",
+      "sourceFrame": 163,
+      "angle": 174.375
+    },
+    {
+      "file": "frames/frame-164.webp",
+      "sourceFrame": 164,
+      "angle": 176.25
+    },
+    {
+      "file": "frames/frame-165.webp",
+      "sourceFrame": 165,
+      "angle": 178.125
+    },
+    {
+      "file": "frames/frame-166.webp",
+      "sourceFrame": 166,
+      "angle": 180.0
+    },
+    {
+      "file": "frames/frame-167.webp",
+      "sourceFrame": 167,
+      "angle": 181.8
+    },
+    {
+      "file": "frames/frame-168.webp",
+      "sourceFrame": 168,
+      "angle": 183.6
+    },
+    {
+      "file": "frames/frame-169.webp",
+      "sourceFrame": 169,
+      "angle": 185.4
+    },
+    {
+      "file": "frames/frame-170.webp",
+      "sourceFrame": 170,
+      "angle": 187.2
+    },
+    {
+      "file": "frames/frame-171.webp",
+      "sourceFrame": 171,
+      "angle": 189.0
+    },
+    {
+      "file": "frames/frame-172.webp",
+      "sourceFrame": 172,
+      "angle": 190.8
+    },
+    {
+      "file": "frames/frame-173.webp",
+      "sourceFrame": 173,
+      "angle": 192.6
+    },
+    {
+      "file": "frames/frame-174.webp",
+      "sourceFrame": 174,
+      "angle": 194.4
+    },
+    {
+      "file": "frames/frame-175.webp",
+      "sourceFrame": 175,
+      "angle": 196.2
+    },
+    {
+      "file": "frames/frame-176.webp",
+      "sourceFrame": 176,
+      "angle": 198.0
+    },
+    {
+      "file": "frames/frame-177.webp",
+      "sourceFrame": 177,
+      "angle": 199.8
+    },
+    {
+      "file": "frames/frame-178.webp",
+      "sourceFrame": 178,
+      "angle": 201.6
+    },
+    {
+      "file": "frames/frame-179.webp",
+      "sourceFrame": 179,
+      "angle": 203.4
+    },
+    {
+      "file": "frames/frame-180.webp",
+      "sourceFrame": 180,
+      "angle": 205.2
+    },
+    {
+      "file": "frames/frame-181.webp",
+      "sourceFrame": 181,
+      "angle": 207.0
+    },
+    {
+      "file": "frames/frame-182.webp",
+      "sourceFrame": 182,
+      "angle": 208.8
+    },
+    {
+      "file": "frames/frame-183.webp",
+      "sourceFrame": 183,
+      "angle": 210.6
+    },
+    {
+      "file": "frames/frame-184.webp",
+      "sourceFrame": 184,
+      "angle": 212.4
+    },
+    {
+      "file": "frames/frame-185.webp",
+      "sourceFrame": 185,
+      "angle": 214.2
+    },
+    {
+      "file": "frames/frame-186.webp",
+      "sourceFrame": 186,
+      "angle": 216.0
+    },
+    {
+      "file": "frames/frame-187.webp",
+      "sourceFrame": 187,
+      "angle": 217.8
+    },
+    {
+      "file": "frames/frame-188.webp",
+      "sourceFrame": 188,
+      "angle": 219.6
+    },
+    {
+      "file": "frames/frame-189.webp",
+      "sourceFrame": 189,
+      "angle": 221.4
+    },
+    {
+      "file": "frames/frame-190.webp",
+      "sourceFrame": 190,
+      "angle": 223.2
+    },
+    {
+      "file": "frames/frame-191.webp",
+      "sourceFrame": 191,
+      "angle": 225.0
+    }
+  ]
+}
