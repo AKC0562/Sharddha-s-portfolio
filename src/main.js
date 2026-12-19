@@ -154,66 +154,6 @@ function initAnimations() {
   }
 
   if (!reducedMotion) {
-    ScrollTrigger.create({
-      trigger: '.about-panel',
-      start: 'top top',
-      end: '+=75%',
-      pin: true,
-    });
-    gsap.utils.toArray('.statement-word').forEach((word, index) => {
-      gsap.to(word, {
-        color: '#2A1C15',
-        ease: 'none',
-        scrollTrigger: {
-          trigger: '.about-panel',
-          start: `${8 + index * 6}% top`,
-          end: `${32 + index * 6}% top`,
-          scrub: true,
-        },
-      });
-    });
-
-    gsap.utils.toArray('.skill-row-left').forEach((row) => {
-      gsap.fromTo(row, { xPercent: -9 }, {
-        xPercent: 4,
-        ease: 'none',
-        scrollTrigger: { trigger: '.skills-section', start: 'top bottom', end: 'bottom top', scrub: true },
-      });
-    });
-    gsap.utils.toArray('.skill-row-right').forEach((row) => {
-      gsap.fromTo(row, { xPercent: 7 }, {
-        xPercent: -4,
-        ease: 'none',
-        scrollTrigger: { trigger: '.skills-section', start: 'top bottom', end: 'bottom top', scrub: true },
-      });
-    });
-
-    const workTrack = document.querySelector('.work-track');
-    gsap.to(workTrack, {
-      x: () => -(workTrack.scrollWidth - innerWidth),
-      ease: 'none',
-      scrollTrigger: {
-        trigger: '.work-section',
-        start: 'top top',
-        end: () => `+=${workTrack.scrollWidth - innerWidth}`,
-        scrub: 0.7,
-        pin: true,
-        invalidateOnRefresh: true,
-      },
-    });
-
-    gsap.fromTo('.timeline-line', { scaleY: 0, transformOrigin: 'top' }, {
-      scaleY: 1,
-      ease: 'none',
-      scrollTrigger: { trigger: '.timeline', start: 'top 72%', end: 'bottom 52%', scrub: true },
-    });
-    gsap.utils.toArray('.timeline-row').forEach((row, index) => {
-      gsap.from(row, {
-        x: index % 2 ? 42 : -42,
-        opacity: 0,
-        scrollTrigger: { trigger: row, start: 'top 80%', end: 'top 54%', scrub: 0.6 },
-      });
-    });
     gsap.from('.contact-portrait', {
       scale: 0.76,
       rotate: -9,
