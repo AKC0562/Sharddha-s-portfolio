@@ -54,7 +54,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .eyebrow { margin: 0; font-size: 12px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
 .hero-eyebrow { margin-bottom: 15px; }
 .hero-eyebrow span { padding: 0 5px; }
-.hello { margin: 0 0 -12px 4px; font-size: 17px; }
+.hello { margin: 0 0 -8px 4px; font-size: clamp(24px, 2.4vw, 32px); }
 .script-name { margin: 0; font: 600 clamp(82px, 10.1vw, 146px)/.93 'Dancing Script', cursive; letter-spacing: -.055em; text-shadow: 0 3px 1px #46150729, 0 10px 24px #42150929; }
 .name-period { color: var(--ochre); }
 .hero-bio { margin: 23px 0 25px; font-size: 16px; line-height: 1.55; }
